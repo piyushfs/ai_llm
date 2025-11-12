@@ -1,0 +1,1 @@
+@llm_prompt.txt place a atm straddle sell order when nifty reaches above 25000, then if nifty goes below 24500 or if time is 3.15pm, exit all positions
